@@ -4,5 +4,6 @@
 
 * Presentación de la sesión: https://213.236.4.181:16444/index.php/s/mQa7UJA5jMluSYS
 * Libros interesantes:
-* * 
+  * https://www.systemsapproach.org/books.html
+
 
